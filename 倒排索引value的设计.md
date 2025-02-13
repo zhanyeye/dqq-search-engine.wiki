@@ -4,3 +4,11 @@
 > 倒排索引的value除了可以存储文档id, 还可以存储位运算信息，方便过滤筛选。
 
 在 bits 中存储doc的部分属性，遍历倒排索引时，可按bits完成部分筛选功能
+
+## 用bits 表示离散属性
+- 需要符合 bits & on = on
+- 需要不符合 bits & off = 0
+![image](https://github.com/user-attachments/assets/e5b0abda-7b9e-4c68-91b1-788b66476c68)
+> https://excalidraw.com/#json=vh6JWrSispRogUhEshzea,KB3nJpHY0nsjQ_Ay4Mu9gQ
+
+## 用
