@@ -14,4 +14,4 @@
 > https://excalidraw.com/#json=vh6JWrSispRogUhEshzea,KB3nJpHY0nsjQ_Ay4Mu9gQ
 
 ## 离散属性有多个值
-一个属性有多个选项时，可以用二进制来表述属性？
+不是所有属性都能用一个bit来表示，那就用多个bit来表示呗！
