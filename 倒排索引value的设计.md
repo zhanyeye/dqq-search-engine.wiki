@@ -1,4 +1,4 @@
-
+[课程视频](https://www.bilibili.com/cheese/play/ep466897?csource=common_channelclass_watchedrecord_null)
 ![image](https://github.com/user-attachments/assets/05656a7c-6ea0-4a9d-bf9a-808bcee4de27)
 
 > 倒排索引的value除了可以存储文档id, 还可以存储位运算信息，方便过滤筛选。
