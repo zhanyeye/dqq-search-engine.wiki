@@ -21,6 +21,8 @@
 ![[image](https://excalidraw.com/#json=I4M8LT-3C89-aveh3i1oV,g-lVe-saL9LjktISyKvaTw)](https://github.com/user-attachments/assets/ac806a9b-7e95-42c3-b418-d45a34e773b1)
 
 ## 连续属性离散化
+![image](https://github.com/user-attachments/assets/4972a41e-eff9-4fd1-bf33-17e15134abde)
+*https://excalidraw.com/#json=kPfXIUrtKHvKPrGW2MZ4V,zRUWxUgkY9PMj7EKddUzng*
 
 - 只能做到初步筛选，还需要用doc详情做精确筛选
 - **即使这样也很棒了**，已经过滤了很多数据了，因为倒排索引时存储在内存中的，读取遍历的速度非常快，但是文档这种正排索引存储在磁盘中，查找速度非常慢
