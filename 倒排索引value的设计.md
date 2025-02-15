@@ -18,7 +18,7 @@
 - 不是所有属性都能用一个bit来表示，那就用多个bit来表示呗！
 - 有些离散取值是排斥、包含关系
 
-todo: 有两个图待做笔记
+![[image](https://excalidraw.com/#json=I4M8LT-3C89-aveh3i1oV,g-lVe-saL9LjktISyKvaTw)](https://github.com/user-attachments/assets/ac806a9b-7e95-42c3-b418-d45a34e773b1)
 
 ## 连续属性离散化
 
