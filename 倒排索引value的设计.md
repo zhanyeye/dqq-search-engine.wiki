@@ -25,7 +25,7 @@
 - 只能做到初步筛选，还需要用doc详情做精确筛选
 - **即使这样也很棒了**，已经过滤了很多数据了，因为倒排索引时存储在内存中的，读取遍历的速度非常快，但是文档这种正排索引存储在磁盘中，查找速度非常慢
 
-![image](https://github.com/user-attachments/assets/ebc940f6-aa44-4712-95d0-b31a4ffb9d66)
+![https://excalidraw.com/#json=I4M8LT-3C89-aveh3i1oV,g-lVe-saL9LjktISyKvaTw](https://github.com/user-attachments/assets/ebc940f6-aa44-4712-95d0-b31a4ffb9d66)
 
 
 todo: 有一个图
